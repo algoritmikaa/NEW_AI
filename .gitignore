@@ -1,9 +1,0 @@
-# Временные файлы Microsoft Office (создаются, когда файл открыт)
-~$*.pptx
-~$*.docx
-~$*.xlsx
-*.tmp
-
-# Системные файлы Windows
-Thumbs.db
-desktop.ini
